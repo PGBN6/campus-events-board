@@ -1,6 +1,6 @@
 # Campus Events Board
 
-Built by [Francis Maric].
+Built by Francis Maric.
 
 <!-- TODO 5.4: one sentence on what this project is. -->
 

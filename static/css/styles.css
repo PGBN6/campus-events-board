@@ -191,3 +191,5 @@ button {
     grid-template-columns: 2fr 1fr;
   }
 }
+button:hover {background: #0b5d57;}
+button:disabled {opacity: 0.6; cursor: not-allowed;}
